@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — Velocity</title>
+  <meta name="description" content="О автосалоне Velocity: история, ценности и контакты для связи.">
+  <meta name="theme-color" content="#0b0b0c">
+
+  <link rel="icon" type="image/svg+xml" href="img/logo/favicon.svg">
+  <link rel="preload" href="fonts/inter/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/playfair-display/playfair-display-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header">
+    <div class="header__inner">
+      <nav class="header__nav header__nav--left" aria-label="Основная навигация">
+        <a class="header__link" href="index.html">Главная</a>
+        <a class="header__link" href="catalog.html">Каталог</a>
+      </nav>
+
+      <a class="header__logo" href="index.html" aria-label="Velocity — на главную">
+        <img class="header__logo-image" src="img/logo/logo.svg" alt="Velocity" width="67" height="49">
+      </a>
+
+      <nav class="header__nav header__nav--right" aria-label="Разделы сайта">
+        <a class="header__link" href="rent.html">Аренда</a>
+        <span class="header__link header__link--active" aria-current="page">О нас</span>
+      </nav>
+
+      <button
+        class="header__burger"
+        type="button"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" inert>
+      <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+        <a class="mobile-menu__link" href="index.html">Главная</a>
+        <a class="mobile-menu__link" href="catalog.html">Каталог</a>
+        <a class="mobile-menu__link" href="rent.html">Аренда</a>
+        <span class="mobile-menu__link mobile-menu__link--active" aria-current="page">О нас</span>
+      </nav>
+    </div>
+  </header>
+
+        <main id="main" class="about-page">
+    <section class="about-hero" aria-labelledby="about-title">
+      <div class="about-hero__inner container">
+        <div class="about-hero__content">
+          <h1 class="about-hero__title" id="about-title">Velocity. Наследие и превосходство</h1>
+          <p class="about-hero__text">
+            Для нас автомобиль никогда не был просто средством передвижения. В Velocity мы видим
+            в каждой модели произведение инженерного искусства, символ характера и отражение вашей
+            исключительной индивидуальности. С 1986 года наша страсть к техническому совершенству
+            объединяет ценителей редкой эстетики и запредельной динамики. Мы не просто продаем
+            автомобили – мы создаем доверие, передаваемое из поколения в поколение, и открываем
+            доступ к культуре бескомпромиссной роскоши.
+          </p>
+        </div>
+
+        <img
+          class="about-hero__logo"
+          src="img/logo/logo-color.png"
+          srcset="img/logo/logo-color.png 1x, img/logo/logo-color@2x.png 2x"
+          alt="Velocity"
+          width="502"
+          height="285"
+        >
+      </div>
+    </section>
+
+    <section class="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <h2 class="advantages__title" id="advantages-title">Почему нам доверяют</h2>
+
+        <div class="advantages__grid">
+          <div class="advantage-card">
+            <p class="advantage-card__text">
+              Каждый автомобиль проходит строгий технический аудит по 140 пунктам перед тем,
+              как попасть в наш шоурум.
+            </p>
+          </div>
+
+          <div class="advantage-card">
+            <p class="advantage-card__text">
+              Мы создаем персональные комплектации и находим редкие коллекционные экземпляры
+              под ваши личные запросы.
+            </p>
+          </div>
+
+          <div class="advantage-card">
+            <p class="advantage-card__text">
+              уже 40 лет мы строим отношения, основанные на доверии, конфиденциальности
+              и любви к автомобильной эстетике.
+            </p>
+          </div>
+
+          <div class="advantage-card">
+            <p class="advantage-card__text">
+              Мы предоставляем полный консьерж-сервис: персональное обслуживание, доставку
+              автомобиля в любую точку и доступ в закрытый клуб владельцев Velocity.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-history" id="history" aria-labelledby="history-title">
+      <div class="about-history__inner container">
+        <div class="about-history__content">
+          <h2 class="about-history__title" id="history-title">Наша история</h2>
+          <p class="about-history__text">
+            В 1986 году всё начиналось с простой мечты и закрытого сообщества единомышленников.
+            Небольшой клуб страстных коллекционеров и ценителей редких спорткаров собирался,
+            чтобы делиться опытом, обсуждать эстетику гоночной инженерии и помогать друг другу
+            находить уникальные экземпляры по всему миру. В те годы нами двигала исключительно
+            чистая страсть к скорости и уважение к автомобильной культуре.
+          </p>
+          <p class="about-history__text">
+            За сорок лет этот клубный дух трансформировался в нечто грандиозное. Сегодня Velocity –
+            ведущий импортер суперкаров и ультра-роскошных автомобилей на рынке. Но несмотря на
+            изменившиеся масштабы, передовые технологии и статус, мы полностью сохранили ценности
+            1986 года: камерную атмосферу закрытого клуба, безупречную репутацию и искренний трепет
+            перед каждым инженерным шедевром на четырех колесах.
+          </p>
+        </div>
+
+        <img
+          class="about-history__image"
+          src="img/history/classic-car.png"
+          srcset="img/history/classic-car.png 1x, img/history/classic-car@2x.png 2x"
+          alt="Классический Chevrolet Chevelle"
+          width="570"
+          height="463"
+          loading="lazy"
+        >
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__inner container">
+        <h2 class="contact__title" id="contact-title">Оставьте свою заявку и мы свяжемся с вами</h2>
+
+        <form class="contact-form" action="mailto:info@velocity.by" method="post" enctype="text/plain">
+          <label class="visually-hidden" for="contact-name">Ваше имя</label>
+          <input
+            class="contact-form__input"
+            id="contact-name"
+            name="name"
+            type="text"
+            placeholder="Ваше имя"
+            autocomplete="given-name"
+            required
+          >
+
+          <label class="visually-hidden" for="contact-surname">Ваша фамилия</label>
+          <input
+            class="contact-form__input"
+            id="contact-surname"
+            name="surname"
+            type="text"
+            placeholder="Ваша фамилия"
+            autocomplete="family-name"
+            required
+          >
+
+          <label class="visually-hidden" for="contact-phone">Ваш номер телефона</label>
+          <input
+            class="contact-form__input"
+            id="contact-phone"
+            name="phone"
+            type="tel"
+            placeholder="Ваш номер телефона"
+            autocomplete="tel"
+            required
+          >
+
+          <button class="contact-form__submit" type="submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <a class="footer__logo" href="index.html">Velocity</a>
+
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <div class="footer__column">
+          <h2 class="footer__title">Модели</h2>
+          <a class="footer__link" href="catalog.html">Конфигуратор</a>
+          <a class="footer__link" href="rent.html">Аренда</a>
+        </div>
+        <div class="footer__column">
+          <h2 class="footer__title">О нас</h2>
+          <a class="footer__link" href="about.html#history">История</a>
+          <a class="footer__link" href="about.html#contact">Контакты</a>
+        </div>
+
+      </nav>
+    </div>
+
+    <p class="footer__copyright container">© 2026 Velocity. Все права защищены</p>
+  </footer>
+</body>
+</html>

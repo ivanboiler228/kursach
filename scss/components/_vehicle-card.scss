@@ -1,0 +1,57 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.vehicle-card {
+  &__link {
+    display: block;
+    color: inherit;
+  }
+
+  &__label {
+    display: block;
+    margin: 0 0 34px;
+    font-family: $font-display;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $black;
+  }
+
+  &__title {
+    margin: 0 0 17px;
+    font-family: $font-display;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: $black;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  @include media-max($bp-mobile-lg) {
+    &__label {
+      margin-bottom: 24px;
+    }
+
+    &__title {
+      margin-bottom: 16px;
+      font-size: 30px;
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    &__label {
+      margin-bottom: 18px;
+      font-size: 14px;
+    }
+
+    &__title {
+      margin-bottom: 14px;
+      font-size: 28px;
+    }
+  }
+}

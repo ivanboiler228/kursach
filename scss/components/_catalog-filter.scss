@@ -1,0 +1,95 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.catalog-filter {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 270px;
+  padding-top: 27px;
+
+  &__item {
+    padding: 0;
+    font-family: $font-body;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $black;
+    text-align: center;
+    white-space: nowrap;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    transition: opacity $transition, color $transition;
+
+    &:hover {
+      opacity: 0.7;
+    }
+
+    & + & {
+      margin-top: 104px;
+    }
+
+    &--active {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 189px;
+      height: 49px;
+      padding: 0 24px;
+      font-size: 20px;
+      color: $white;
+      background-color: $black;
+      border-radius: 999px;
+      opacity: 1;
+    }
+
+    &--active + & {
+      margin-top: 94px;
+    }
+  }
+
+  @include media-max($bp-laptop) {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    padding-top: 0;
+    margin-bottom: 36px;
+    gap: 16px 24px;
+
+    &__item {
+      font-size: 18px;
+
+      & + &,
+      &--active + & {
+        margin-top: 0;
+      }
+
+      &--active {
+        width: auto;
+        min-width: 150px;
+        height: 44px;
+        padding: 0 24px;
+        font-size: 16px;
+      }
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    justify-content: flex-start;
+    gap: 12px 18px;
+    margin-bottom: 28px;
+
+    &__item {
+      font-size: 16px;
+
+      &--active {
+        height: 42px;
+        min-width: 140px;
+        padding: 0 20px;
+        font-size: 15px;
+      }
+    }
+  }
+}

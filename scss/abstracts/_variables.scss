@@ -1,0 +1,24 @@
+
+$black: #0b0b0c;
+$white: #ffffff;
+$gray: #d7d7d7;
+$dark: #1f1d1d;
+
+
+$font-display: "Playfair Display", "Times New Roman", serif;
+$font-body: "Inter", Arial, sans-serif;
+$font-card: "Montserrat", Arial, sans-serif;
+
+
+$header-height: 72px;
+$container-width: 1174px;
+$container-padding: clamp(20px, 3vw, 40px);
+$transition: 0.25s ease;
+
+$bp-wide: 1920px;
+$bp-desktop: 1440px;
+$bp-laptop: 1200px;
+$bp-tablet: 992px;
+$bp-mobile-lg: 768px;
+$bp-mobile: 560px;
+$bp-small: 390px;

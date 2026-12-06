@@ -1,0 +1,110 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.footer {
+  padding: 48px 0 24px;
+  color: $white;
+  background-color: $black;
+
+  &__inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    font-family: $font-display;
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: $white;
+  }
+
+  &__nav {
+    display: flex;
+    align-items: flex-start;
+    gap: 96px;
+    padding-right: 76px;
+  }
+
+  &__column {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    flex: 0 0 100px;
+    width: 100px;
+  }
+
+  &__title {
+    margin: 0 0 8px;
+    font-family: $font-body;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: $white;
+  }
+
+  &__link {
+    font-family: $font-body;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: $gray;
+    transition: color $transition;
+
+    &:hover {
+      color: $white;
+    }
+  }
+
+  &__copyright {
+    margin: 53px auto 0;
+    font-family: $font-body;
+    font-size: 14px;
+    line-height: 1.4;
+    color: $gray;
+    text-align: center;
+  }
+
+  @include media-max($bp-tablet) {
+    &__inner {
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    &__nav {
+      gap: 64px;
+      padding-right: 0;
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    padding: 40px 0 24px;
+
+    &__logo {
+      font-size: 32px;
+    }
+
+    &__nav {
+      width: 100%;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    &__column {
+      flex: 0 1 auto;
+      width: auto;
+    }
+
+    &__title,
+    &__link {
+      font-size: 14px;
+    }
+
+    &__copyright {
+      margin-top: 40px;
+      font-size: 12px;
+    }
+  }
+}

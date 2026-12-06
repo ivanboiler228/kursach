@@ -1,0 +1,13 @@
+{
+  "name": "velocity",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Адаптивный сайт автосалона Velocity — курсовой проект",
+  "scripts": {
+    "sass": "sass --no-source-map --style=expanded scss/main.scss css/style.css",
+    "watch": "sass --no-source-map --style=expanded --watch scss/main.scss css/style.css"
+  },
+  "devDependencies": {
+    "sass": "^1.107.0"
+  }
+}

@@ -1,0 +1,77 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.catalog--rent {
+  padding: 182px 0 112px;
+
+  .catalog__inner {
+    --container-width: 1189px;
+    gap: 30px;
+  }
+
+  .catalog__content {
+    width: 889px;
+  }
+
+  .catalog__grid {
+    grid-template-columns: repeat(3, 289px);
+    gap: 36px 11px;
+    padding-left: 0;
+  }
+
+  .catalog-filter {
+    padding-top: 0;
+  }
+
+  @media (min-width: $bp-wide) {
+    .catalog__inner {
+      transform: translateX(9px);
+    }
+  }
+
+  @include media-max($bp-laptop) {
+    padding: 56px 0 72px;
+
+    .catalog__inner {
+      display: block;
+      transform: none;
+    }
+
+    .catalog__content {
+      width: auto;
+    }
+
+    .catalog__grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .catalog-filter {
+      margin-bottom: 36px;
+    }
+
+    .catalog-filter__item--active {
+      width: auto;
+      min-width: 150px;
+    }
+  }
+
+  @include media-max($bp-mobile-lg) {
+    .catalog__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    padding: 48px 0 64px;
+
+    .catalog__inner {
+      --container-gutter: 32px;
+    }
+
+    .catalog__grid {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+  }
+}

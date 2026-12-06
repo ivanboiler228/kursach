@@ -1,0 +1,402 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.about-page {
+  --container-width: 1170px;
+}
+
+.about-hero {
+  padding: 51px 0;
+  background-color: $white;
+
+  &__inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  &__content {
+    flex: none;
+    width: 670px;
+  }
+
+  &__title {
+    margin: 0 0 37px;
+    font-family: $font-display;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $black;
+  }
+
+  &__text {
+    width: 644px;
+    margin: 0;
+    font-family: $font-display;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $black;
+  }
+
+  &__logo {
+    flex: none;
+    width: 502px;
+    height: 285px;
+    margin-right: -22px;
+    object-fit: contain;
+  }
+
+  @include media-max($bp-laptop) {
+    padding: 64px 0;
+
+    &__content {
+      flex: 1;
+      width: auto;
+    }
+
+    &__title {
+      margin-bottom: 24px;
+      font-size: 34px;
+    }
+
+    &__text {
+      width: 100%;
+      font-size: 16px;
+    }
+
+    &__logo {
+      width: 360px;
+      height: auto;
+      margin-right: 0;
+    }
+  }
+
+  @include media-max($bp-mobile-lg) {
+    padding: 48px 0;
+
+    &__inner {
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    &__title {
+      font-size: 32px;
+    }
+
+    &__logo {
+      width: 300px;
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    padding: 40px 0;
+
+    &__title {
+      font-size: 28px;
+    }
+
+    &__text {
+      font-size: 15px;
+    }
+
+    &__logo {
+      width: 220px;
+    }
+  }
+}
+
+.advantages {
+  padding: 32px 0 89px;
+  background-color: $white;
+
+  &__title {
+    margin: 0 0 27px;
+    font-family: $font-display;
+    font-size: 45px;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: center;
+    color: $black;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 270px);
+    gap: 30px;
+  }
+
+  @include media-max($bp-laptop) {
+    padding: 56px 0;
+
+    &__title {
+      margin-bottom: 32px;
+      font-size: 36px;
+    }
+
+    &__grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+  }
+
+  @include media-max($bp-mobile-lg) {
+    &__title {
+      font-size: 32px;
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    padding: 40px 0 48px;
+
+    &__grid {
+      grid-template-columns: 1fr;
+    }
+
+    &__title {
+      font-size: 28px;
+    }
+  }
+}
+
+.advantage-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 270px;
+  height: 233px;
+  padding: 10px;
+  background-color: $gray;
+  border-radius: 24px;
+
+  &__text {
+    width: 250px;
+    margin: 0;
+    font-family: $font-display;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $black;
+  }
+
+  @include media-max($bp-laptop) {
+    width: auto;
+    height: 200px;
+
+    &__text {
+      width: 100%;
+      font-size: 18px;
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    height: 180px;
+
+    &__text {
+      font-size: 17px;
+    }
+  }
+}
+
+.about-history {
+  padding: 6px 0;
+  background-color: $white;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 464px 570px;
+    align-items: start;
+    justify-content: space-between;
+  }
+
+  &__title {
+    margin: 0 0 38px;
+    font-family: $font-display;
+    font-size: 45px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $black;
+  }
+
+  &__text {
+    margin: 0 0 19px;
+    font-family: $font-body;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $black;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  &__image {
+    display: block;
+    width: 570px;
+    height: 463px;
+    margin-top: 30px;
+    object-fit: cover;
+  }
+
+  @include media-max($bp-laptop) {
+    padding: 56px 0;
+
+    &__inner {
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    &__title {
+      margin-bottom: 24px;
+      font-size: 36px;
+    }
+
+    &__text {
+      font-size: 15px;
+    }
+
+    &__image {
+      width: 100%;
+      height: 360px;
+      margin-top: 0;
+    }
+  }
+
+  @include media-max($bp-mobile-lg) {
+    &__inner {
+      grid-template-columns: 1fr;
+    }
+
+    &__image {
+      height: 300px;
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    padding: 40px 0 48px;
+
+    &__title {
+      font-size: 30px;
+    }
+
+    &__text {
+      font-size: 14px;
+    }
+
+    &__image {
+      height: 240px;
+    }
+  }
+}
+
+.contact {
+  margin-top: 1px;
+  padding: 20px 0 129px;
+  background-color: $white;
+
+  &__title {
+    margin: 0 0 42px;
+    font-family: $font-display;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $black;
+  }
+
+  @include media-max($bp-laptop) {
+    padding: 56px 0 64px;
+
+    &__title {
+      margin-bottom: 26px;
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    padding: 40px 0 48px;
+
+    &__title {
+      font-size: 18px;
+    }
+  }
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  width: 370px;
+  height: 236px;
+  padding-top: 8px;
+
+  &__input {
+    width: 100%;
+    height: 40px;
+    padding: 0 16px;
+    font-family: $font-display;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $black;
+    background-color: #e4e4e4;
+    border: 0;
+    border-radius: 156px;
+    outline: 0;
+    transition: background-color $transition;
+
+    &::placeholder {
+      color: rgba(0, 0, 0, 0.3);
+      opacity: 1;
+    }
+
+    &:focus {
+      background-color: #dddddd;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $black;
+      outline-offset: 2px;
+    }
+  }
+
+  &__submit {
+    align-self: flex-start;
+    width: 173px;
+    height: 40px;
+    padding: 0;
+    font-family: $font-display;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $white;
+    background-color: $black;
+    border: 0;
+    border-radius: 83px;
+    cursor: pointer;
+    transition: background-color $transition, transform 0.15s ease;
+
+    &:hover {
+      background-color: #1a1a1a;
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+
+  @include media-max($bp-laptop) {
+    width: 100%;
+    max-width: 370px;
+    height: auto;
+    padding-top: 0;
+  }
+
+  @include media-max($bp-mobile) {
+    gap: 14px;
+
+    &__submit {
+      width: 100%;
+    }
+  }
+}

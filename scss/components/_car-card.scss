@@ -1,0 +1,207 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.car-card {
+  width: 100%;
+  height: 349px;
+  min-height: 349px;
+  overflow: hidden;
+  background-color: $white;
+  border: 1px solid rgba(0, 0, 0, 0.09);
+  transition: border-color $transition, box-shadow $transition;
+
+  &[hidden] {
+    display: none;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: 100%;
+    padding: 0 4px;
+    color: inherit;
+  }
+
+  &__media {
+    flex: none;
+    width: 270px;
+    max-width: 100%;
+    height: 147px;
+    overflow: hidden;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform $transition;
+  }
+
+  &__content:hover &__image {
+    transform: scale(1.05);
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__title {
+    flex: none;
+    min-height: 27px;
+    margin: 0;
+    font-family: $font-card;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: $black;
+  }
+
+  &__specs {
+    position: relative;
+    display: block;
+    flex: none;
+    min-height: 31px;
+    margin: 0;
+    padding-left: 18px;
+    overflow: hidden;
+    font-family: $font-body;
+    font-size: 18px;
+    line-height: 1.2;
+    color: $black;
+    white-space: nowrap;
+  }
+
+  &__spec-icon {
+    position: absolute;
+    top: 7px;
+    left: 0;
+    width: 19px;
+    height: 24px;
+  }
+
+  &__colors {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 6px;
+    min-height: 41px;
+    margin: 0;
+  }
+
+  &__color {
+    display: block;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+
+    &--blue {
+      background-color: #8fb8c9;
+    }
+
+    &--red {
+      background-color: #ff0000;
+    }
+
+    &--black {
+      background-color: #000000;
+    }
+  }
+
+  &__price {
+    display: flex;
+    flex: none;
+    align-items: flex-start;
+    min-height: 55px;
+    margin: 0;
+    font-family: $font-body;
+    font-size: 23px;
+    line-height: 1.2;
+    color: $black;
+  }
+
+  &:hover {
+    border-color: $black;
+  }
+
+  @include media-max($bp-laptop) {
+    height: auto;
+    min-height: 0;
+
+    &__content {
+      gap: 10px;
+      padding-bottom: 6px;
+    }
+
+    &__media {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 270 / 147;
+    }
+
+    &__body {
+      gap: 10px;
+    }
+
+    &__title {
+      min-height: 0;
+      font-size: 22px;
+    }
+
+    &__specs {
+      display: flex;
+      align-items: flex-start;
+      gap: 4px;
+      min-height: 0;
+      padding-left: 0;
+      overflow: visible;
+      font-size: 15px;
+      white-space: normal;
+    }
+
+    &__spec-icon {
+      position: static;
+      flex: none;
+      width: 16px;
+      height: 20px;
+      margin-top: 3px;
+    }
+
+    &__colors {
+      min-height: 0;
+    }
+
+    &__color {
+      width: 22px;
+      height: 22px;
+    }
+
+    &__price {
+      min-height: 0;
+      font-size: 20px;
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    &__title {
+      font-size: 20px;
+    }
+
+    &__price {
+      font-size: 18px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .car-card__image {
+    transition: none;
+  }
+
+  .car-card__content:hover .car-card__image {
+    transform: none;
+  }
+}

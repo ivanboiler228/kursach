@@ -1,0 +1,236 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+:root {
+  --header-height: #{$header-height};
+}
+
+@include media-min($bp-wide) {
+  :root {
+    --header-height: 3.75vw;
+  }
+}
+
+@include media-max($bp-mobile) {
+  :root {
+    --header-height: 66px;
+  }
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: $black;
+
+  &__inner {
+    position: relative;
+    z-index: 95;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    height: var(--header-height);
+    margin: 0 auto;
+    padding: 0 $container-padding;
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+  }
+
+  &__nav--left {
+    justify-self: end;
+    gap: clamp(20px, 4.7vw, 90px);
+    margin-right: clamp(16px, 3.4vw, 64px);
+  }
+
+  &__nav--right {
+    justify-self: start;
+    gap: clamp(20px, 5.85vw, 112px);
+    margin-left: clamp(16px, 4.4vw, 84px);
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    align-self: start;
+    margin-top: 4px;
+  }
+
+  &__logo-image {
+    width: 67px;
+    height: 49px;
+  }
+
+  &__link {
+    position: relative;
+    display: inline-block;
+    padding: 4px 0;
+    font-family: $font-body;
+    font-size: clamp(18px, 1.7vw, 23px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: $gray;
+    white-space: nowrap;
+    transition: color $transition;
+
+    &::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 2px;
+      background-color: currentColor;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.2s ease;
+    }
+
+    &:hover {
+      color: $white;
+
+      &::after {
+        transform: scaleX(1);
+      }
+    }
+
+    &:active {
+      color: $white;
+    }
+
+    &--active {
+      font-size: clamp(20px, 1.95vw, 26px);
+      font-weight: 900;
+      color: $white;
+
+      &::after {
+        display: none;
+      }
+    }
+  }
+
+  &__burger {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    z-index: 110;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    transform: translateY(-50%);
+  }
+
+  &__burger-line {
+    display: block;
+    width: 26px;
+    height: 2px;
+    background-color: $white;
+    border-radius: 1px;
+    transition:
+      transform $transition,
+      opacity 0.2s ease;
+  }
+
+  &__burger--active &__burger-line:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  &__burger--active &__burger-line:nth-child(2) {
+    opacity: 0;
+  }
+
+  &__burger--active &__burger-line:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  @include media-min($bp-wide) {
+    &__logo {
+      margin-top: 0.2083vw;
+    }
+
+    &__logo-image {
+      width: 3.4896vw;
+      height: 2.5521vw;
+    }
+
+    &__nav--left {
+      gap: 4.6875vw;
+      margin-right: 3.3333vw;
+    }
+
+    &__nav--right {
+      gap: 5.8333vw;
+      margin-left: 4.375vw;
+    }
+
+    &__link {
+      font-size: 1.1979vw;
+
+      &--active {
+        font-size: 1.3542vw;
+      }
+    }
+  }
+
+  @include media-max($bp-tablet) {
+    &__inner {
+      display: flex;
+      height: var(--header-height);
+      justify-content: flex-start;
+      padding: 0 16px;
+    }
+
+    &__nav {
+      display: none;
+    }
+
+    &__logo {
+      flex: 0 0 auto;
+      align-self: center;
+      margin: 0;
+    }
+
+    &__logo-image {
+      width: 50px;
+      height: 37px;
+    }
+
+    &__burger {
+      display: flex;
+      right: 10px;
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    &__logo-image {
+      width: 57px;
+      height: 42px;
+    }
+
+    &__burger {
+      right: 57px;
+      gap: 9px;
+    }
+
+    &__burger-line {
+      width: 34px;
+      height: 3px;
+    }
+
+    &__burger--active &__burger-line:nth-child(1) {
+      transform: translateY(12px) rotate(45deg);
+    }
+
+    &__burger--active &__burger-line:nth-child(3) {
+      transform: translateY(-12px) rotate(-45deg);
+    }
+  }
+}

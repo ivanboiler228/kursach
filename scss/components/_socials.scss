@@ -1,0 +1,91 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.socials {
+  padding: 87px 0 95px;
+  text-align: center;
+  background-color: $white;
+
+  &__title {
+    margin: 0 0 48px;
+    font-family: $font-display;
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: $black;
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 230px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__link {
+    display: inline-flex;
+    color: $black;
+    transition:
+      transform $transition,
+      opacity $transition;
+
+    &:hover {
+      transform: translateY(-2px);
+      opacity: 0.75;
+    }
+  }
+
+  &__icon {
+    width: 70px;
+    height: 70px;
+  }
+
+  @include media-max($bp-laptop) {
+    &__list {
+      gap: 120px;
+    }
+  }
+
+  @include media-max($bp-mobile-lg) {
+    padding: 64px 0 72px;
+
+    &__title {
+      margin-bottom: 36px;
+      font-size: 32px;
+    }
+
+    &__list {
+      gap: 54px;
+    }
+
+    &__icon {
+      width: 54px;
+      height: 54px;
+    }
+  }
+
+  @include media-max($bp-mobile) {
+    padding: 48px 0 56px;
+
+    &__inner {
+      --container-gutter: 32px;
+    }
+
+    &__title {
+      margin-bottom: 28px;
+      font-size: 28px;
+    }
+
+    &__list {
+      gap: 28px;
+    }
+
+    &__icon {
+      width: 40px;
+      height: 40px;
+    }
+  }
+}

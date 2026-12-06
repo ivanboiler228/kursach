@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог автомобилей — Velocity</title>
+  <meta name="description" content="Каталог премиальных автомобилей автосалона Velocity: спорткары, внедорожники и электромобили.">
+  <meta name="theme-color" content="#0b0b0c">
+
+  <link rel="icon" type="image/svg+xml" href="img/logo/favicon.svg">
+  <link rel="preload" href="fonts/inter/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/playfair-display/playfair-display-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header">
+    <div class="header__inner">
+      <nav class="header__nav header__nav--left" aria-label="Основная навигация">
+        <a class="header__link" href="index.html">Главная</a>
+        <span class="header__link header__link--active" aria-current="page">Каталог</span>
+      </nav>
+
+      <a class="header__logo" href="index.html" aria-label="Velocity — на главную">
+        <img class="header__logo-image" src="img/logo/logo.svg" alt="Velocity" width="67" height="49">
+      </a>
+
+      <nav class="header__nav header__nav--right" aria-label="Разделы сайта">
+        <a class="header__link" href="rent.html">Аренда</a>
+        <a class="header__link" href="about.html">О нас</a>
+      </nav>
+
+      <button
+        class="header__burger"
+        type="button"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" inert>
+      <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+        <a class="mobile-menu__link" href="index.html">Главная</a>
+        <span class="mobile-menu__link mobile-menu__link--active" aria-current="page">Каталог</span>
+        <a class="mobile-menu__link" href="rent.html">Аренда</a>
+        <a class="mobile-menu__link" href="about.html">О нас</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="catalog" aria-labelledby="catalog-title">
+      <h1 class="visually-hidden" id="catalog-title">Каталог автомобилей Velocity</h1>
+
+      <div class="catalog__inner container">
+        <div class="catalog-filter" role="group" aria-label="Фильтр автомобилей">
+          <button class="catalog-filter__item catalog-filter__item--active" type="button" data-filter="all" aria-pressed="true">Все модели</button>
+          <button class="catalog-filter__item" type="button" data-filter="sport" aria-pressed="false">Спорткары</button>
+          <button class="catalog-filter__item" type="button" data-filter="suv" aria-pressed="false">Внедорожники</button>
+          <button class="catalog-filter__item" type="button" data-filter="electric" aria-pressed="false">Электромобили</button>
+        </div>
+
+        <div class="catalog__content">
+          <div class="catalog__grid">
+          <article class="car-card" data-category="sport">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/porsche-911-gt3-rs.jpg" alt="Porsche 911 GT3 RS" width="270" height="147">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Porsche 911 GT3 RS</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>525 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>3.2 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">32 000 000 ₽</p>
+              </div>
+            </div>
+          </article>
+          <article class="car-card" data-category="sport">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/mercedes-amg-gt.jpg" alt="Mercedes-AMG GT" width="270" height="147">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Mercedes-AMG GT</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>730 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>3.2 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">От 45 000 000 ₽</p>
+              </div>
+            </div>
+          </article>
+          <article class="car-card" data-category="sport">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/dodge-charger-srt-hellcat.jpg" alt="Dodge Charger SRT Hellcat" width="270" height="147">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Dodge Charger SRT Hellcat</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>717 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>3.6 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">14 500 000 ₽</p>
+              </div>
+            </div>
+          </article>
+          <article class="car-card" data-category="suv">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/mercedes-amg-g63.jpg" alt="Mercedes-AMG G 63" width="270" height="147" loading="lazy">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Mercedes-AMG G 63</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>585 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>4.5 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">26 000 000 ₽</p>
+              </div>
+            </div>
+          </article>
+          <article class="car-card" data-category="suv">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/lamborghini-urus-performante.jpg" alt="Lamborghini Urus Performante" width="270" height="147" loading="lazy">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Lamborghini Urus Performante</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>666 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>3.5 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">35 000 000 ₽</p>
+              </div>
+            </div>
+          </article>
+          <article class="car-card" data-category="suv">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/lada-granta-drive-active.jpg" alt="Lada Granta Drive Active" width="270" height="147" loading="lazy">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Lada Granta Drive Active</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>90 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>10.5 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">1 050 000 ₽</p>
+              </div>
+            </div>
+          </article>
+          <article class="car-card" data-category="electric">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/porsche-taycan-turbo.jpg" alt="Porsche Taycan Turbo" width="270" height="147" loading="lazy">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Porsche Taycan Turbo</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>761 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>2.8 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">21 000 000 ₽</p>
+              </div>
+            </div>
+          </article>
+          <article class="car-card" data-category="electric">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/mercedes-maybach-s-class.jpg" alt="Mercedes-Maybach S-Class" width="270" height="147" loading="lazy">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Mercedes-Maybach S-Class</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>503 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>4.8 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">29 500 000 ₽</p>
+              </div>
+            </div>
+          </article>
+          <article class="car-card" data-category="electric">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/rolls-royce-spectre.jpg" alt="Rolls-Royce Spectre" width="270" height="147" loading="lazy">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Rolls-Royce Spectre</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>585 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>4.5 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">75 000 000 ₽</p>
+              </div>
+            </div>
+          </article>
+
+            <div class="catalog__extra" id="catalog-extra" hidden>
+          <article class="car-card" data-category="sport">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/porsche-911-gt3-rs.jpg" alt="Porsche 911 Turbo S" width="270" height="147" loading="lazy">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Porsche 911 Turbo S</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>650 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>2.7 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">38 000 000 ₽</p>
+              </div>
+            </div>
+          </article>
+          <article class="car-card" data-category="sport">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/mercedes-amg-gt.jpg" alt="Mercedes-AMG GT 63 S" width="270" height="147" loading="lazy">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Mercedes-AMG GT 63 S</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>639 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>3.2 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">52 000 000 ₽</p>
+              </div>
+            </div>
+          </article>
+          <article class="car-card" data-category="suv">
+            <div class="car-card__content">
+                            <div class="car-card__media">
+<img class="car-card__image" src="img/cars/catalog/mercedes-amg-g63.jpg" alt="Mercedes-AMG G 63 Mansory" width="270" height="147" loading="lazy">
+              </div>
+              <div class="car-card__body">
+                <h2 class="car-card__title">Mercedes-AMG G 63 Mansory</h2>
+                <p class="car-card__specs">
+                  <svg class="car-card__spec-icon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M8.2 0 2 7.4h3.3L5.8 14 12 6.4H8.7L8.2 0Z"/>
+                  </svg>
+                  <span>800 л.с.</span>
+                  <span aria-hidden="true">•</span>
+                  <span>4.4 сек до 100 км/ч</span>
+                </p>
+                <div class="car-card__colors" role="img" aria-label="Доступные цвета: голубой, красный, чёрный">
+                  <span class="car-card__color car-card__color--blue"></span>
+                  <span class="car-card__color car-card__color--red"></span>
+                  <span class="car-card__color car-card__color--black"></span>
+                </div>
+                <p class="car-card__price">42 000 000 ₽</p>
+              </div>
+            </div>
+          </article>
+            </div>
+          </div>
+
+          <button class="catalog__more" type="button" aria-expanded="false" aria-controls="catalog-extra">Больше моделей</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <a class="footer__logo" href="index.html">Velocity</a>
+
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <div class="footer__column">
+          <h2 class="footer__title">Модели</h2>
+          <a class="footer__link" href="catalog.html">Конфигуратор</a>
+          <a class="footer__link" href="rent.html">Аренда</a>
+        </div>
+        <div class="footer__column">
+          <h2 class="footer__title">О нас</h2>
+          <a class="footer__link" href="about.html#history">История</a>
+          <a class="footer__link" href="about.html#contact">Контакты</a>
+        </div>
+
+      </nav>
+    </div>
+
+    <p class="footer__copyright container">© 2026 Velocity. Все права защищены</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+@use "../abstracts/variables" as *;
+
+.container {
+  width: min(
+    var(--container-width, #{$container-width}),
+    calc(100% - var(--container-gutter, 40px))
+  );
+  margin-inline: auto;
+}
