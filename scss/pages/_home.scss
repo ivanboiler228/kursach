@@ -114,10 +114,6 @@
   }
 
   @include media-max($bp-mobile) {
-    &__inner {
-      --container-gutter: 32px;
-    }
-
     &__content {
       padding-top: 48px;
     }
@@ -181,7 +177,6 @@
     padding: 48px 0 56px;
 
     &__inner {
-      --container-gutter: 32px;
       gap: 48px;
     }
   }

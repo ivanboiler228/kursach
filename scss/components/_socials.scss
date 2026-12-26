@@ -70,10 +70,6 @@
   @include media-max($bp-mobile) {
     padding: 48px 0 56px;
 
-    &__inner {
-      --container-gutter: 32px;
-    }
-
     &__title {
       margin-bottom: 28px;
       font-size: 28px;

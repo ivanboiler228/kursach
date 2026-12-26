@@ -1,10 +1,6 @@
 @use "../abstracts/variables" as *;
 @use "../abstracts/mixins" as *;
 
-.about-page {
-  --container-width: 1170px;
-}
-
 .about-hero {
   padding: 51px 0;
   background-color: $white;

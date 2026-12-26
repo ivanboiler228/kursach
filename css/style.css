@@ -127,7 +127,8 @@ button {
 }
 
 .container {
-  width: min(var(--container-width, 1174px), 100% - var(--container-gutter, 40px));
+  max-width: 1174px;
+  width: calc(100% - 40px);
   margin-inline: auto;
 }
 
@@ -928,9 +929,6 @@ button {
   .socials {
     padding: 48px 0 56px;
   }
-  .socials__inner {
-    --container-gutter: 32px;
-  }
   .socials__title {
     margin-bottom: 28px;
     font-size: 28px;
@@ -1136,9 +1134,6 @@ button {
   }
 }
 @media (max-width: 560px) {
-  .history__inner {
-    --container-gutter: 32px;
-  }
   .history__content {
     padding-top: 48px;
   }
@@ -1191,7 +1186,6 @@ button {
     padding: 48px 0 56px;
   }
   .vehicles__inner {
-    --container-gutter: 32px;
     gap: 48px;
   }
 }
@@ -1202,7 +1196,6 @@ button {
 .catalog__inner {
   display: flex;
   align-items: flex-start;
-  --container-width: 1234px;
   gap: 12px;
 }
 .catalog__content {
@@ -1282,9 +1275,6 @@ button {
   .catalog {
     padding: 48px 0 64px;
   }
-  .catalog__inner {
-    --container-gutter: 32px;
-  }
   .catalog__grid {
     grid-template-columns: 1fr;
     gap: 24px;
@@ -1302,7 +1292,6 @@ button {
   padding: 182px 0 112px;
 }
 .catalog--rent .catalog__inner {
-  --container-width: 1189px;
   gap: 30px;
 }
 .catalog--rent .catalog__content {
@@ -1353,17 +1342,10 @@ button {
   .catalog--rent {
     padding: 48px 0 64px;
   }
-  .catalog--rent .catalog__inner {
-    --container-gutter: 32px;
-  }
   .catalog--rent .catalog__grid {
     grid-template-columns: 1fr;
     gap: 24px;
   }
-}
-
-.about-page {
-  --container-width: 1170px;
 }
 
 .about-hero {
