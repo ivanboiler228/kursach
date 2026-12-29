@@ -187,9 +187,12 @@
     min-height: 512px;
     background-color: $dark;
 
-    &__image,
+    &__image {
+      object-position: 16% center;
+    }
+
     &__overlay {
-      display: none;
+      background: linear-gradient(rgba(11, 11, 12, 0.72) 0%, rgba(11, 11, 12, 0.6) 42%, rgba(11, 11, 12, 0.12) 80%);
     }
 
     &__content {
